@@ -21,6 +21,22 @@ My earlier work in data science gives me a foundation in **Python, SQL and machi
 
 ## Automation toolkit
 
+<p align="center">
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="40" height="40" alt="n8n logo" title="n8n" /> &nbsp;
+  <img src="https://cdn.simpleicons.org/uipath/FA4616" width="40" height="40" alt="UiPath logo" title="UiPath" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python logo" title="Python" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript logo" title="JavaScript" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js logo" title="Node.js" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="40" height="40" alt="Playwright logo" title="Playwright" />
+</p>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker logo" title="Docker" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git logo" title="Git" /> &nbsp;
+  <img src="https://cdn.simpleicons.org/github/8B949E" width="40" height="40" alt="GitHub logo" title="GitHub" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL logo" title="PostgreSQL" /> &nbsp;
+  <img src="https://cdn.simpleicons.org/apachekafka/4DB6AC" width="40" height="40" alt="Apache Kafka logo" title="Apache Kafka" />
+</p>
+
 | Area | Tools and skills |
 | --- | --- |
 | **AI agents & knowledge** | AI agents, prompt engineering, agent workflows, vector databases, RAG, human-in-the-loop |
