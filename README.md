@@ -48,12 +48,12 @@ My earlier work in data science gives me a foundation in **Python, SQL and machi
 
 ## Selected automation work
 
-### [Pollion Job Claimer](https://github.com/SeifMagdy66/pollion-job-claimer-showcase)
+### <img src="https://raw.githubusercontent.com/SeifMagdy66/claimer/main/docs/images/claimer.svg" width="20" height="20" alt="" align="middle"> [Claimer](https://github.com/SeifMagdy66/claimer)
 
-A private mailbox-to-portal automation agent with guarded acceptance, assignment verification, attempt recordings and outcome notifications. Includes persistent deduplication and isolated browser regression scenarios.
+A private mailbox-to-portal automation agent with guarded acceptance, assignment verification, attempt recordings and outcome notifications. The dashboard shows verified claim values and ranks clients by offer volume.
 
 **Node.js · Playwright · IMAP · Workflow verification**<br>
-[View the public overview](https://github.com/SeifMagdy66/pollion-job-claimer-showcase) — the implementation and operational data remain private.
+[View the public overview](https://github.com/SeifMagdy66/claimer) — the implementation and operational data remain private.
 
 ### [Pulse — Project Intelligence Agent](https://seifmagdy66.github.io/Seif-portfolio/projects/pulse/)
 
